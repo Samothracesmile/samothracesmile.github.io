@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.yihaoxia123.com/sitemap.xml
